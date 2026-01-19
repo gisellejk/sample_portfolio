@@ -1,0 +1,378 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bgCol);
+}
+
+:root {
+    --textCol: #222222;
+    --navCol: #bfb27f;
+    --bgCol: #fcedc8;
+    --butCol: #fcd06a;
+    --hFont: fantasy;
+    --tFont: monospace;
+}
+
+/* For Navigatin Bar  */
+nav {
+    width: 100%;
+    height: 60px;
+    background-color: var(--butCol);
+    color: var(--textCol);
+    font-family: var(--hFont);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    box-shadow: -7px 10px 20px -1px rgba(0,0,0,0.71);
+}
+
+.logo img{
+    height: 40px;
+    width: auto;
+    display: block;
+}
+
+nav ul {
+    width: auto;
+    height: 50px;
+    /* background-color: whitesmoke; */
+
+    list-style-type: none;
+
+    gap: 20px;
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--textCol);
+    font-size: 1.3em;
+    
+    padding: 10px 15px;
+    border-radius: 8px;
+}
+
+nav ul li a:hover {
+    cursor: pointer;
+    opacity: 0.5;
+}
+
+/* For HomePage */
+
+#home {
+    width: 100%;
+    height: 350px;
+    background-color: var(--bgCol);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#home .firD {
+    width: 650px;
+    height: 80%;
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: column;
+}
+
+#home .firD h1 {
+    font-size: 3em;
+    font-family:var(--hFont);
+}
+
+#home .firD span {
+    font-size: 1.3em;
+    font-family: var(--tFont);
+    color: var(--textCol);
+}
+
+#home .firD button {
+    padding: 15px 15px;
+    font-size: 1.1em;
+    background-color: var(--butCol);
+    border: none;
+    border-radius: 10px;
+
+    color: var(--textCol);
+    font-family: var(--tFont);
+}
+
+#home .firD button:hover {
+    opacity: 0.5;
+    cursor: pointer;
+}
+
+/* About Me Section */
+#profile {
+    width: 100%;
+    height: 300px;
+    /* background-color: violet; */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 0;
+
+    margin-bottom: 30px;
+}
+
+#profile .pfDiv {
+    width: 80%;
+    height: auto;
+    /* background-color: yellow; */
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 20px;
+    align-items: center;
+
+}
+
+#profile div h2 {
+    font-size: 2rem;
+    color: var(--textCol);
+    font-family: var(--hFont);
+}
+
+#profile div .imgText {
+    width: 85%;
+    height: 70%;
+    /* background-color: aqua; */
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#profile div .imgText img {
+    height: 150px;
+    border-radius: 100px;
+    border: 2px solid var(--butCol);
+}
+
+#profile div .imgText p {
+    font-family: var(--tFont);
+    color: var(--textCol);
+
+    width: 550px;
+    height: 120px;
+    text-align: center;
+    line-height: 30px;
+    font-size: 1.3rem;
+}
+
+/* Skill Section */
+#skill {
+    width: 100%;
+    height: 750px;
+    /* background-color: yellowgreen; */
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+
+#skill .firSki, .secSki {
+    width: 80%;
+    height: 300px;
+    /* background-color: var(--butCol); */
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#skill .firSki .test, .secSki .test {
+    width: 400px;
+    height: 100%;
+    background-color: var(--butCol);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#skill .test:hover{
+    box-shadow: -7px 10px 20px -1px rgba(0,0,0,0.71);
+}
+
+#skill h2 {
+    font-family: var(--hFont);
+    font-size: 1.5rem;
+    color: var(--textCol);
+}
+.test  .ul {
+    width: 90%;
+    height: 200px;
+
+    color: var(--textCol);
+    font-family: var(--tFont);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+
+    padding-left: 20px;
+    font-size: 1.3rem;
+}
+
+/* Contact Section */
+#contact {
+    width: 100%;
+    height: 300px;
+    /* background-color: yellowgreen; */
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#contact .contText {
+    width: 400px;
+    height: 250px;
+    /* background-color: violet; */
+    color: var(--textCol);
+    font-size: 1.1rem;
+    font-family: var(--tFont);
+}
+
+#contact .contText table tr td:hover {
+    color: var(--butCol);
+    cursor: pointer;
+}
+
+
+#contact .contMap {
+    width: 400px;
+    height: 250px;
+    /* background-color: violet; */
+}
+
+#contact .contMap iframe {
+    width: 100%;
+    height: 100%;
+}
+
+footer {
+    width: 100%;
+    height: 40px;
+    line-height: 35px;
+    text-align: center;
+    background-color: var(--butCol);
+
+    font-size: 1.1rem;
+    color: var(--textCol);
+    font-family: var(--tFont);
+}
+
+@media (max-width: 768px) {
+    nav {
+        justify-content: center;
+        width: 100%;
+
+    }
+
+    nav ul {
+        margin-right: 30px;
+    }
+
+    nav ul li a {
+        font-size: 0.8rem;
+    
+    }
+
+    nav .logo img {
+        display: none;
+    }
+
+    nav .menu {
+        display: none;
+    }
+
+    #home {
+        height: 450px;
+        text-align: center;
+        line-height: 60px;
+        margin-top: 50px;
+    }
+
+    #profile {
+        width: 100%;
+        height: 500px;
+        margin-bottom: 100px;
+    }
+
+    #profile .pfDiv {
+        height: 100%;
+    }
+    
+    #profile .pfDiv .imgText {
+        width: 100%;
+        height: 100px;
+        flex-direction: column;
+
+    }
+    
+    #profile .pfDiv .imgText p {
+        margin-top: 20px;
+        width: 90%;
+    }
+
+    #skill {
+        width: 100%;
+        height: 1600px;
+
+        font-size: 0.8rem;
+    }
+
+    #skill .firSki, .secSki {
+        width: 90%;
+        height: 1400px;
+        flex-direction: column;
+    }
+
+    #skill .firSki .test {
+        width: 300px;
+        height: 250px;
+
+    }
+
+    #skill .firSki .test ul {
+        width: 250px;
+        height: 200px;
+
+
+    }
+
+    #contact {
+
+        flex-direction: column;
+        height: 300px;
+
+        margin-top: 20px;
+        margin-bottom: 30px;
+
+    }
+}
